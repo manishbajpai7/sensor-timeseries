@@ -1,0 +1,14 @@
+{
+    "model_metrics": {
+        "MAE": 0.12389002217294884,
+        "RMSE": 0.2752789785202679
+    },
+    "baseline_metrics": {
+        "MAE": 0.09201773835920181,
+        "RMSE": 0.10557987526084112
+    },
+    "residual_analysis": {
+        "mean_residual": 0.12208070953436795,
+        "std_residual": 0.2518159388462703
+    }
+}

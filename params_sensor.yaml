@@ -1,0 +1,33 @@
+pipeline:
+  type: sensor
+  mode: training
+
+paths:
+  raw_data: data/sensor_raw.csv
+  preprocessed_data: data/sensor_processed.csv
+  feature_data: data/sensor_features.csv
+
+artifacts:
+  base_path: artifacts/
+  model: artifacts/sensor_model.pkl
+  scaler: artifacts/sensor_scaler.pkl
+  features: artifacts/sensor_features.pkl
+
+reports:
+  evaluation: reports/sensor_evaluation.json
+
+schema:
+  timestamp_col: timestamp
+  sensor_columns:
+    - temperature
+    - vibration
+    - pressure
+
+feature_engineering:
+  lags: [1, 2, 3]
+  rolling_window: 5
+
+training:
+  split_ratio: 0.8
+  target_source_col: temperature
+  random_state: 42

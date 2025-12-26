@@ -1,0 +1,72 @@
+2025-12-26 20:37:48,229 | INFO | Starting SENSOR ML pipeline
+2025-12-26 20:37:48,355 | INFO | Sensor data loaded: 30 rows
+2025-12-26 20:37:48,361 | INFO | Sensor schema validation passed
+2025-12-26 20:37:48,471 | INFO | Sensor data written to data/sensor_raw.csv
+2025-12-26 20:37:48,475 | INFO | Sensor ingestion completed successfully
+2025-12-26 20:37:48,494 | INFO | Loaded sensor data: (30, 4)
+2025-12-26 20:37:48,500 | INFO | Sensor schema validation passed
+2025-12-26 20:37:48,578 | INFO | Missing values handled
+2025-12-26 20:37:48,710 | INFO | Outliers treated
+2025-12-26 20:37:48,746 | INFO | Time-based features created
+2025-12-26 20:37:48,819 | INFO | Sensor scaler fitted and saved
+2025-12-26 20:37:48,859 | INFO | Processed sensor data saved to data/sensor_processed.csv
+2025-12-26 20:37:49,099 | INFO | Sensor preprocessing pipeline completed successfully
+2025-12-26 20:37:49,440 | INFO | Loaded preprocessed sensor data: (30, 7)
+2025-12-26 20:37:49,507 | INFO | Sensor feature schema validated
+2025-12-26 20:37:49,592 | INFO | Lag features created
+2025-12-26 20:37:49,693 | INFO | Rolling window features created
+2025-12-26 20:37:49,708 | INFO | Rate-of-change features created
+2025-12-26 20:37:49,720 | INFO | Dropped NA rows after feature engineering
+2025-12-26 20:37:49,725 | INFO | Sensor feature metadata saved
+2025-12-26 20:37:49,742 | INFO | Sensor features saved to data/sensor_features.csv
+2025-12-26 20:37:49,746 | INFO | Sensor feature engineering completed successfully
+2025-12-26 20:37:49,827 | INFO | Loaded sensor feature data: (26, 25)
+2025-12-26 20:37:49,836 | INFO | Time-series schema validated
+2025-12-26 20:37:49,846 | INFO | Target generated using forward shift
+2025-12-26 20:37:49,851 | INFO | Time-based split applied
+2025-12-26 20:37:51,756 | INFO | Sensor model trained successfully
+2025-12-26 20:37:52,195 | INFO | Validation MAE=0.5631, RMSE=0.6140
+2025-12-26 20:37:52,405 | INFO | Sensor model saved
+2025-12-26 20:37:52,504 | INFO | Sensor model training completed successfully
+2025-12-26 20:37:52,573 | INFO | Loaded evaluation data: (26, 25)
+2025-12-26 20:37:52,671 | INFO | Time series validation passed
+2025-12-26 20:37:53,535 | INFO | Model loaded successfully
+2025-12-26 20:37:54,262 | INFO | Evaluation report saved
+2025-12-26 20:37:54,279 | INFO | Sensor model evaluation completed successfully
+2025-12-26 20:37:54,309 | INFO | SENSOR ML pipeline completed successfully
+2025-12-26 20:48:15,643 | INFO | Starting SENSOR ML pipeline
+2025-12-26 20:48:15,707 | INFO | Sensor data loaded: 30 rows
+2025-12-26 20:48:15,714 | INFO | Sensor schema validation passed
+2025-12-26 20:48:15,824 | INFO | Sensor data written to data/sensor_raw.csv
+2025-12-26 20:48:15,833 | INFO | Sensor ingestion completed successfully
+2025-12-26 20:48:15,872 | INFO | Loaded sensor data: (30, 4)
+2025-12-26 20:48:15,887 | INFO | Sensor schema validation passed
+2025-12-26 20:48:15,931 | INFO | Missing values handled
+2025-12-26 20:48:16,014 | INFO | Outliers treated
+2025-12-26 20:48:16,054 | INFO | Time-based features created
+2025-12-26 20:48:16,105 | INFO | Sensor scaler fitted and saved
+2025-12-26 20:48:16,117 | INFO | Processed sensor data saved to data/sensor_processed.csv
+2025-12-26 20:48:16,121 | INFO | Sensor preprocessing pipeline completed successfully
+2025-12-26 20:48:16,139 | INFO | Loaded preprocessed sensor data: (30, 7)
+2025-12-26 20:48:16,143 | INFO | Sensor feature schema validated
+2025-12-26 20:48:16,182 | INFO | Lag features created
+2025-12-26 20:48:16,225 | INFO | Rolling window features created
+2025-12-26 20:48:16,241 | INFO | Rate-of-change features created
+2025-12-26 20:48:16,250 | INFO | Dropped NA rows after feature engineering
+2025-12-26 20:48:16,259 | INFO | Sensor feature metadata saved
+2025-12-26 20:48:16,280 | INFO | Sensor features saved to data/sensor_features.csv
+2025-12-26 20:48:16,293 | INFO | Sensor feature engineering completed successfully
+2025-12-26 20:48:16,358 | INFO | Loaded sensor feature data: (26, 25)
+2025-12-26 20:48:16,368 | INFO | Time-series schema validated
+2025-12-26 20:48:16,376 | INFO | Target generated using forward shift
+2025-12-26 20:48:16,378 | INFO | Time-based split applied
+2025-12-26 20:48:17,939 | INFO | Sensor model trained successfully
+2025-12-26 20:48:18,466 | INFO | Validation MAE=0.5631, RMSE=0.6140
+2025-12-26 20:48:18,581 | INFO | Sensor model saved
+2025-12-26 20:48:18,594 | INFO | Sensor model training completed successfully
+2025-12-26 20:48:18,621 | INFO | Loaded evaluation data: (26, 25)
+2025-12-26 20:48:18,722 | INFO | Time series validation passed
+2025-12-26 20:48:18,934 | INFO | Model loaded successfully
+2025-12-26 20:48:19,318 | INFO | Evaluation report saved
+2025-12-26 20:48:19,325 | INFO | Sensor model evaluation completed successfully
+2025-12-26 20:48:19,366 | INFO | SENSOR ML pipeline completed successfully
